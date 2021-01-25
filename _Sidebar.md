@@ -14,5 +14,6 @@
 
 # Recursos externos
 * [Documentación externa](https://github.com/TeamBiscochito/animales-salvajes-web/wiki/Documentaci%C3%B3n-externa)
+* [Bibliografía](https://github.com/TeamBiscochito/animales-salvajes-web/wiki/Bibliografía)
 
 # Notas de Versiones
