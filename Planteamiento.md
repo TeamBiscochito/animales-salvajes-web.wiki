@@ -24,7 +24,7 @@
    - Entrar en el menú de usuario
 
 - Footer
-   - Al iniciar la aplicación poner Team Biscochito abjo copyright etc.
+   - Al iniciar la aplicación poner Team Biscochito abajo copyright etc.
 
 - Carta
    - Mejorar diseño de la carta, poniendo de background una foto difuminada de cada medio del animal, por ejemplo, la tortuga una foto del mar de fondo.
