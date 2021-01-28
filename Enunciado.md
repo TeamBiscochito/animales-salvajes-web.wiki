@@ -17,7 +17,7 @@ En el modo de juego, el jugador puede consultar su puntuación y jugar. Si opta 
 
 (Intent implícita) En la pantalla del perfil del jugador añadir un botón para enviar por correo la puntuación acumulada del jugador a su propio correo.
 
-(ContentResolver - ContentProvider)El jugador podrá enviar el correo antes mencionado a cualquier contacto elegido de su lista de contactos (mostrada a través de un RecyclerView) (opcional).
+(ContentResolver - ContentProvider) El jugador podrá enviar el correo antes mencionado a cualquier contacto elegido de su lista de contactos (mostrada a través de un RecyclerView) (opcional).
 
 Las tablas de la base de datos serán las siguientes:
 
