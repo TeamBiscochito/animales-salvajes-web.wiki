@@ -25,12 +25,13 @@
 # Página Web:	# Página Web:
 
 
-- [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)	- [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
-@@ -12,4 +36,8 @@
-- [https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd](https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd)	- [https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd](https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd)
+- [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
+- [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
+- [https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd](https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd)
+- [https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd](https://www.jasoft.org/Blog/post/PermaLinkaspxguid=f4c37df1-0b5d-414b-85da-b05e3cd)
 - [https://www.quirksmode.org/dom/inputfile.html](https://www.quirksmode.org/dom/inputfile.html)	- [https://www.quirksmode.org/dom/inputfile.html](https://www.quirksmode.org/dom/inputfile.html)
 - [https://www.bufa.es/javascript-contar-numero-de-caracteres-de-un-textarea/](https://www.bufa.es/javascript-contar-numero-de-caracteres-de-un-textarea/)	- [https://www.bufa.es/javascript-contar-numero-de-caracteres-de-un-textarea/](https://www.bufa.es/javascript-contar-numero-de-caracteres-de-un-textarea/)
-- 	- [https://css-tricks.com/snippets/css/a-guide-to-flexbox/](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [https://css-tricks.com/snippets/css/a-guide-to-flexbox/](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [https://developer.mozilla.org/es/docs/Web/CSS/CSS_Flexible_Box_Layout/Conceptos_Basicos_de_Flexbox](https://developer.mozilla.org/es/docs/Web/CSS/CSS_Flexible_Box_Layout/Conceptos_Basicos_de_Flexbox)
 - [https://code.tutsplus.com/tutorials/submit-a-form-without-page-refresh-using-jquery--net-59](https://code.tutsplus.com/tutorials/submit-a-form-without-page-refresh-using-jquery--net-59)
 - [https://codepen.io/drehimself/pen/QNXpyp](https://codepen.io/drehimself/pen/QNXpyp)
