@@ -22,7 +22,7 @@
 - [https://www.youtube.com/watch?v=lmCH_v3cngc&ab_channel=iloveui](https://www.youtube.com/watch?v=lmCH_v3cngc&ab_channel=iloveui)
 - [https://o7planning.org/12745/android-progressbar](https://o7planning.org/12745/android-progressbar)
 
-# Página Web:	# Página Web:
+# Página Web:
 
 
 - [https://www.impressivewebs.com/demo-files/css-opacity/](https://www.impressivewebs.com/demo-files/css-opacity/)
